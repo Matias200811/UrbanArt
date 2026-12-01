@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leox · Portafolio de Leandro Flores</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="inicio">
+  <header class="wrap">
+    <a href="#inicio" class="brand"><img src="marca.jpg" alt="Leox">Leandro Flores</a>
+    <nav aria-label="Secciones"><a href="#grafica">Obra gráfica</a><a href="#videos">Videos</a></nav>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <p class="kicker">Leox &nbsp;/&nbsp; Portafolio 2026</p>
+        <h1>Mi archivo<br><em>visual.</em></h1>
+        <p class="intro">Una selección de mis trabajos de fotografía, diseño gráfico y producción audiovisual.</p>
+        <a class="action" href="#grafica">Explorar mis obras <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="disco">
+        <canvas id="vinilo" width="720" height="540" aria-label="Disco de vinilo azul con una etiqueta Leox sobre una carátula de color vino">Disco de vinilo Leox.</canvas>
+        <figcaption><span>Leox · Canvas</span><button type="button" id="reproducir">Pausar giro</button></figcaption>
+      </figure>
+    </div>
+    <section id="grafica" aria-labelledby="titulo-grafica">
+      <div class="section-head"><h2 id="titulo-grafica">Obra gráfica</h2><span class="section-count">06 proyectos</span></div>
+      <div class="grid">
+        <article>
+          <a class="piece" href="foto-1.jpg" data-galeria="foto-1 ficha-08" aria-label="Ampliar Fotografía intervenida">
+            <div class="mount" style="--mount:#c5d8d8"><img src="foto-1.jpg" alt="Fotografía intervenida" loading="lazy"></div>
+            <p class="meta">Fotografía y collage</p><h3>Fotografía intervenida</h3>
+          </a>
+        </article>
+        <article>
+          <a class="piece" href="afic-1.jpg" data-galeria="afic-1 ficha-09" aria-label="Ampliar Concurso de cortos animados">
+            <div class="mount" style="--mount:#d9cad5"><img src="afic-1.jpg" alt="Concurso de cortos animados" loading="lazy"></div>
+            <p class="meta">Afiche promocional</p><h3>Concurso de cortos animados</h3>
+          </a>
+        </article>
+        <article>
+          <a class="piece" href="digi-1.jpg" data-galeria="digi-1 ficha-10" aria-label="Ampliar Identidad Leox">
+            <div class="mount" style="--mount:#d9e1e7"><img src="digi-1.jpg" alt="Identidad Leox" loading="lazy"></div>
+            <p class="meta">Diseño de marca</p><h3>Identidad Leox</h3>
+          </a>
+        </article>
+        <article>
+          <a class="piece" href="logo-1.jpg" data-galeria="logo-1 logo-2 logo-3 ficha-11" aria-label="Ampliar VICTA">
+            <div class="mount" style="--mount:#e5d9c2"><img src="logo-1.jpg" alt="VICTA" loading="lazy"></div>
+            <p class="meta">Diseño de interfaz</p><h3>VICTA</h3>
+          </a>
+        </article>
+        <article>
+          <a class="piece" href="imag-3.jpg" data-galeria="imag-3 imag-1 imag-2 imag-4 imag-5 ficha-12" aria-label="Ampliar Leox en papel">
+            <div class="mount" style="--mount:#c5cbd7"><img src="imag-3.jpg" alt="Leox en papel" loading="lazy"></div>
+            <p class="meta">Imagen corporativa</p><h3>Leox en papel</h3>
+          </a>
+        </article>
+        <article>
+          <a class="piece" href="leo--1.jpg" data-galeria="leo--1 ficha-13" aria-label="Ampliar Transformaciones gráficas">
+            <div class="mount" style="--mount:#e4e6ce"><img src="leo--1.jpg" alt="Transformaciones gráficas" loading="lazy"></div>
+            <p class="meta">Forma y patrón</p><h3>Transformaciones gráficas</h3>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section id="videos" aria-labelledby="titulo-videos">
+      <div class="section-head"><h2 id="titulo-videos">Audiovisuales</h2><span class="section-count">02 videos</span></div>
+      <div class="films">
+        <article><video aria-label="Cine video" controls playsinline preload="none" poster="video0.jpg" src="video0.mp4"></video><p class="meta">Video · 01:35</p><h3>Cine video</h3></article>
+        <article><video aria-label="Video FINAL" controls playsinline preload="none" poster="video1.jpg" src="video1.mp4"></video><p class="meta">Video · 01:28</p><h3>Video FINAL</h3></article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><strong>Leox · Leandro Flores</strong><a href="#inicio">Volver arriba ↑</a></footer>
+  <dialog id="visor" aria-labelledby="titulo-obra"><div class="dialog-head"><h2 id="titulo-obra"></h2><button type="button" id="cerrar">Cerrar ×</button></div><div id="imagenes"></div></dialog>
+  <script src="galeria.js"></script>
+  <script src="vinilo.js"></script>
+</body>
+</html>
