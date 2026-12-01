@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>UrbanArt · Diseño, arte y creatividad</title>
   <link rel="stylesheet" href="estilos.css?v=contacto">
+  <style>
+    @media (max-width: 760px) {
+      #disenadores { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      #titulo-disenadores { grid-column: 1 / -1; }
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -34,6 +40,10 @@
       <a class="muestra" href="necas-11/index.html" aria-label="Ver la galería de ñecas 11, Matías Illescas">
         <img src="necas-11/portadas/portafolio.jpg" alt="">
         <strong>ñecas 11 · Matías Illescas ↗</strong>
+      </a>
+      <a class="muestra" href="leox/index.html" aria-label="Ver la galería de Leox, Leandro Flores">
+        <img src="leox/imag-3.jpg" alt="">
+        <strong>Leox · Leandro Flores ↗</strong>
       </a>
     </section>
   </main>
