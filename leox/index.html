@@ -9,13 +9,8 @@
     #contacto { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
     .redes-leox { display: flex; gap: 16px; align-items: center; margin: 24px 0; color: var(--blue); }
     .redes-leox svg { width: 26px; height: 26px; }
-    #consulta { display: grid; gap: 14px; }
-    #consulta label { display: grid; gap: 5px; font-weight: bold; }
-    #consulta input, #consulta textarea { width: 100%; padding: 11px; font: inherit; color: var(--ink); background: #fffdf7; border: 1px solid #88877f; border-radius: 4px; }
-    #consulta textarea { resize: vertical; }
-    #consulta button { justify-self: start; border: 0; font: inherit; font-weight: bold; cursor: pointer; }
-    #vista-mensaje { border-left: 3px solid var(--wine); padding-left: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
-    #vista-mensaje:empty { display: none; }
+    .buzon-leox label { display: block; margin-bottom: 8px; font-weight: bold; }
+    .buzon-leox textarea { width: 100%; padding: 12px; font: inherit; color: var(--ink); background: #fffdf7; border: 1px solid #88877f; border-radius: 4px; resize: vertical; }
     @media (max-width: 620px) { #contacto { grid-template-columns: 1fr; gap: 12px; } header.wrap { flex-wrap: wrap; padding-block: 12px; } }
   </style>
 </head>
@@ -85,44 +80,24 @@
         <article><video aria-label="Video FINAL" controls playsinline preload="none" poster="video1.jpg" src="video1.mp4"></video><p class="meta">Video · 01:28</p><h3>Video FINAL</h3></article>
       </div>
     </section>
-    <section id="contacto" aria-labelledby="titulo-contacto">
-      <div>
-        <h2 id="titulo-contacto">Contacto</h2>
-        <div class="redes-leox" role="group" aria-label="Redes sociales">
+  </main>
+  <footer class="wrap" id="contacto">
+    <div>
+      <strong>Leox · Leandro Flores</strong>
+      <div class="redes-leox" role="group" aria-label="Redes sociales">
           <svg viewBox="0 0 24 24" role="img" aria-label="Instagram" fill="none" stroke="currentColor" stroke-width="2"><title>Instagram</title><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
           <svg viewBox="0 0 24 24" role="img" aria-label="Facebook" fill="currentColor"><title>Facebook</title><circle cx="12" cy="12" r="11"/><path fill="var(--paper)" d="M13.6 23v-8.5h2.9l.5-3.2h-3.4V9.2c0-1 .3-1.7 1.8-1.7H17V4.7c-.8-.1-1.5-.2-2.3-.2-2.7 0-4.4 1.6-4.4 4.5v2.3H7.6v3.2h2.7V23z"/></svg>
           <svg viewBox="0 0 24 24" role="img" aria-label="TikTok" fill="currentColor"><title>TikTok</title><path d="M14 2h3.1a5.3 5.3 0 0 0 5 5.1v3.1a8.4 8.4 0 0 1-5-1.7v7.3a6.6 6.6 0 1 1-6.6-6.6h.9v3.3a3.4 3.4 0 1 0 2.6 3.3z"/></svg>
         </div>
-      </div>
-      <form id="consulta">
-        <p>Formulario de demostración. Puedes previsualizar tu mensaje antes de terminar.</p>
-        <label>Nombre<input id="nombre-contacto" autocomplete="name" required maxlength="100"></label>
-        <label>Correo electrónico<input type="email" id="correo-contacto" autocomplete="email" required maxlength="254"></label>
-        <label>Mensaje<textarea id="texto-contacto" rows="4" required maxlength="1500"></textarea></label>
-        <button class="action" type="submit">Ver mi mensaje</button>
-        <p id="vista-mensaje" role="status"></p>
-      </form>
-    </section>
-  </main>
-  <footer class="wrap"><strong>Leox · Leandro Flores</strong><a href="#inicio">Volver arriba ↑</a></footer>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+    <div class="buzon-leox">
+      <label for="mensaje-queja">Buzón de quejas</label>
+      <textarea id="mensaje-queja" rows="4" maxlength="1500" placeholder="Escribe tu queja aquí…"></textarea>
+    </div>
+  </footer>
   <dialog id="visor" aria-labelledby="titulo-obra"><div class="dialog-head"><h2 id="titulo-obra"></h2><button type="button" id="cerrar">Cerrar ×</button></div><div id="imagenes"></div></dialog>
   <script src="galeria.js"></script>
   <script src="vinilo.js"></script>
-  <script>
-    const consulta = document.querySelector('#consulta');
-    const vista = document.querySelector('#vista-mensaje');
-    consulta.addEventListener('submit', function (evento) {
-      evento.preventDefault();
-      const nombre = document.querySelector('#nombre-contacto').value.trim();
-      const correo = document.querySelector('#correo-contacto').value;
-      const mensaje = document.querySelector('#texto-contacto').value.trim();
-      if (!nombre || !mensaje) {
-        vista.textContent = 'Escribe tu nombre y tu mensaje para ver la vista previa.';
-        return;
-      }
-      vista.textContent = 'Vista previa de ' + nombre + ' (' + correo + ')\n' + mensaje;
-    });
-    consulta.addEventListener('input', function () { vista.textContent = ''; });
-  </script>
 </body>
 </html>
