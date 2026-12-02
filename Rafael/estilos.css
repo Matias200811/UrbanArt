@@ -1,0 +1,128 @@
+/* Rafael Tenesaca · página personal · vichi */
+* { box-sizing: border-box; }
+:root { --negro: #101012; --blanco: #faf9fc; --lila: #c183ff; --violeta: #ac53ff; --morado: #503078; --panel: #1a171e; --borde: #48394f; }
+body {
+  margin: 0; color: var(--blanco); line-height: 1.55;
+  font-family: "DM Sans", Arial, sans-serif;
+  background: radial-gradient(ellipse at 2% 30%, #271d33 0, transparent 47%), var(--negro);
+}
+header, main, footer { width: min(1100px, 90%); margin: auto; }
+header { min-height: 68px; display: flex; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid var(--borde); }
+
+/* marca: único toque cromado */
+.marca {
+  font-family: "Orbitron", "DM Sans", Arial, sans-serif; font-weight: 900; font-size: 1.5rem; letter-spacing: -.02em;
+  text-decoration: none; color: transparent;
+  background: linear-gradient(180deg, #ffffff 0%, #d9c2f5 48%, #8c6bb8 52%, #e9d9ff 100%);
+  -webkit-background-clip: text; background-clip: text;
+}
+.marca::after { content: " ✦"; color: var(--violeta); }
+a { color: inherit; }
+header a:not(.marca) { font-size: .9rem; text-underline-offset: 4px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, canvas:focus-visible { outline: 3px solid var(--lila); outline-offset: 3px; }
+h1, h2, h3, h4, p { margin: 0; }
+
+/* PORTADA */
+.portada {
+  display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(20px, 4vw, 56px); align-items: center;
+  padding: clamp(32px, 6vw, 72px) clamp(18px, 4vw, 50px);
+  background: linear-gradient(90deg, #151318 30%, #151318e0 58%, #28143666), url("../mural.png") right center / cover;
+  border-bottom: 3px solid var(--violeta);
+}
+h1 { font-size: clamp(3.2rem, 9vw, 6.6rem); letter-spacing: -.065em; line-height: .95; }
+h1 span { display: block; color: transparent; -webkit-text-stroke: 2px var(--lila); }
+.bio { margin-top: 18px; max-width: 34ch; line-height: 1.45; font-size: 1.1rem; }
+.bio span { color: var(--lila); }
+.enlaces { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.boton, button {
+  display: inline-block; color: #100a18; cursor: pointer; text-decoration: none; border: 0;
+  background: linear-gradient(180deg, #c98cff 0%, var(--violeta) 55%, #9a40f0 100%);
+  box-shadow: inset 0 1px 0 #ffffff66;
+  padding: .7rem 1.4rem; border-radius: 2rem; font: inherit; font-size: .9rem; font-weight: bold;
+}
+.boton:hover, button:hover { background: var(--lila); }
+.boton.borde { background: transparent; color: var(--blanco); border: 1px solid var(--violeta); box-shadow: none; }
+.boton.borde:hover { background: var(--morado); }
+
+/* afiche pegado en la pared: el gato animado */
+.afiche { position: relative; margin: 0; background: #fff; padding: 12px 12px 8px; transform: rotate(2.5deg); box-shadow: 0 8px 22px #0008; }
+.afiche::before { content: ""; position: absolute; top: -13px; left: 50%; width: 96px; height: 26px; transform: translateX(-50%) rotate(-3deg); background: #ac53ffb3; }
+.afiche video { display: block; width: 100%; margin: 0; }
+.afiche figcaption { color: #333; font-size: .8rem; padding-top: 6px; text-align: center; }
+
+/* SECCIONES */
+section { padding-top: clamp(40px, 6vw, 72px); }
+h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.04em; line-height: 1; margin-bottom: 1.2rem; }
+h2::before { content: ""; display: block; width: 3rem; height: 3px; background: linear-gradient(90deg, var(--violeta), var(--lila)); margin-bottom: .7rem; border-radius: 2px; }
+h3, h4 { font-size: 1.2rem; letter-spacing: -.02em; margin: 0 0 .5rem; }
+small, .nota { color: #d5c8df; }
+.nota { font-size: .88rem; }
+
+.perfil { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: clamp(20px, 4vw, 48px); align-items: center; }
+.perfil img { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 60% 30%; border-radius: 14px; border: 1px solid var(--borde); }
+.perfil p + p, .perfil ul { margin-top: 14px; }
+.perfil ul { padding-left: 1.1rem; list-style: "✦  "; }
+.perfil li { margin: 4px 0; }
+.perfil li::marker { color: var(--violeta); font-size: .8em; }
+
+.rejilla { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 3vw, 32px); }
+.proyecto { background: var(--panel); border: 1px solid var(--borde); border-radius: 14px; overflow: hidden; box-shadow: inset 0 1px 0 #ffffff14; }
+.proyecto .obra { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #fff; }
+.proyecto video.obra { object-fit: contain; }
+.proyecto .texto { padding: 18px 20px 22px; }
+.proyecto .texto p { margin-top: 8px; }
+.herramienta { margin-top: 12px; font-size: .88rem; color: var(--lila); }
+
+.multimedia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 3vw, 32px); align-items: start; }
+.multimedia audio, .multimedia video { display: block; width: 100%; border-radius: 10px; margin-top: 10px; }
+.multimedia p { margin-top: 16px; max-width: 52ch; }
+.multimedia video { aspect-ratio: 1; background: #000; max-width: 420px; }
+
+/* LABORATORIO */
+.laboratorio { background: var(--panel); border: 1px solid var(--borde); border-left: 4px solid #bd77ff; border-radius: 14px; padding: clamp(18px, 3vw, 32px); margin-top: clamp(40px, 6vw, 72px); box-shadow: inset 0 1px 0 #ffffff14; }
+.laboratorio h2 { margin-bottom: .6rem; }
+canvas { display: block; width: 100%; max-width: 450px; height: auto; margin: 20px 0; border: 1px solid var(--violeta); border-radius: 12px; }
+.controles { display: flex; flex-wrap: wrap; gap: 10px; }
+.controles button.sec { background: transparent; color: var(--blanco); border: 1px solid var(--violeta); box-shadow: none; }
+.controles button.sec:hover { background: var(--morado); }
+
+/* FORMULARIO */
+form { background: var(--panel); border: 1px solid var(--borde); border-radius: 14px; padding: clamp(18px, 3vw, 32px); margin-top: 16px; max-width: 720px; }
+label { display: block; margin: 16px 0 6px; font-weight: bold; }
+form > label:first-child { margin-top: 0; }
+input[type="text"], input[type="email"], select, textarea { width: 100%; padding: 10px 12px; border: 1px solid #6a4f80; border-radius: 8px; background: var(--negro); color: var(--blanco); font: inherit; }
+label.opcion { display: inline-block; margin: 6px 18px 0 0; font-weight: normal; }
+fieldset { border: 0; padding: 0; margin: 16px 0 0; }
+legend { font-weight: bold; padding: 0; }
+form button { margin-top: 22px; }
+
+footer { margin-top: clamp(48px, 7vw, 88px); padding: 22px 0 32px; border-top: 1px solid var(--borde); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 1rem; font-size: .85rem; }
+footer span { border-left: 1px solid #888; padding-left: 1rem; }
+
+/* CENTRADO DE SECCIONES (header y footer no se tocan) */
+section { text-align: center; }
+section h2::before { margin-left: auto; margin-right: auto; }
+.perfil ul { display: inline-block; text-align: left; }
+#trabajos .enlaces { justify-content: center; margin-bottom: 8px; }
+form, .laboratorio canvas { margin-left: auto; margin-right: auto; }
+.controles { justify-content: center; }
+form { text-align: left; }
+.multimedia { grid-template-columns: minmax(0, 560px); justify-content: center; }
+.multimedia p { margin-left: auto; margin-right: auto; }
+
+/* CATEGORÍAS DE TRABAJOS */
+.categoria { margin-top: clamp(32px, 5vw, 56px); scroll-margin-top: 16px; }
+.categoria h3 { font-size: 1.5rem; color: var(--lila); margin-bottom: 1.2rem; }
+.proyecto .obra.vertical { aspect-ratio: 3 / 4; object-fit: contain; background: #0c0b0e; }
+.proyecto .obra.entero { object-fit: contain; background: #0c0b0e; }
+.proyecto .obra.entero:not(.vertical) { aspect-ratio: auto; }
+.proyecto.ancho { grid-column: 1 / -1; }
+.rejilla .proyecto:last-child:nth-child(odd):not(.ancho) { grid-column: 1 / -1; width: calc(50% - 16px); justify-self: center; }
+@media (max-width: 760px) { .rejilla .proyecto:last-child:nth-child(odd):not(.ancho) { width: 100%; } }
+
+@media (max-width: 760px) {
+  .portada, .perfil, .rejilla, .multimedia { grid-template-columns: 1fr; }
+  .portada { background-position: 64% center; }
+  .afiche { max-width: 340px; margin: 8px auto 0; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }

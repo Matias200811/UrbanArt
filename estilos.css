@@ -17,7 +17,7 @@ h1 img { display: block; width: 100%; }
 .ventajas p { display: flex; align-items: center; justify-content: center; gap: 1rem; font-size: .87rem; border-right: 1px solid #38323b; }
 .ventajas p:last-child { border: 0; }
 .ventajas b { color: #b557ff; font: 2.5rem Georgia, serif; }
-.galeria { padding: 2rem 7%; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2%; align-items: center; background: linear-gradient(125deg,#242226,#141416 60%,#242126); }
+.galeria { padding: 2rem 7%; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; align-items: center; background: linear-gradient(125deg,#242226,#141416 60%,#242126); }
 .galeria img { width: 100%; aspect-ratio: 1.65; object-fit: cover; border-radius: 8px; }
 h2 { font-size: clamp(24px, 2.65vw, 44px); line-height: .95; margin: 0; }
 h2::before { content: ""; display: block; width: 3rem; height: 3px; background: #a24cff; margin-bottom: .7rem; }

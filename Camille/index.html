@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Camille · Doménica Guerrero — Portafolio · VÉRTICE</title>
+  <meta name="description" content="Portafolio de Doménica Guerrero (Camille), Diseñador Multimedia: producción audiovisual, fotografía, diseño gráfico e ilustración. Parte del equipo de VÉRTICE.">
+  <meta name="theme-color" content="#813D43">
+
+  <!-- Tipografías: Cormorant Garamond (titulares editoriales) + DM Sans (texto).
+       Si no cargan, el CSS usa Georgia / sans-serif como respaldo. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Marca que JavaScript está activo (las animaciones de aparición solo se aplican si hay JS) -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ ENCABEZADO Y NAVEGACIÓN ============ -->
+  <header class="site-header" id="inicio-top">
+    <div class="wrap header-in">
+      <a class="brand" href="#inicio" aria-label="Camille, ir al inicio">
+        <img src="assets/img/logo-lacre.png" alt="" width="585" height="800">
+        <span>Portafolio</span>
+      </a>
+
+      <!-- Botón hamburguesa (solo móvil). JavaScript alterna la clase .open y aria-expanded -->
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="nav" aria-label="Principal">
+        <a href="#inicio" data-sec="inicio">Inicio</a>
+        <a href="#sobre-mi" data-sec="sobre-mi">Sobre mí</a>
+        <a href="#trabajos" data-sec="trabajos">Trabajos</a>
+        <a href="#lienzo" data-sec="lienzo">Lienzo</a>
+        <a href="#contacto" data-sec="contacto">Contacto</a>
+        <!-- Enlace de regreso a la landing grupal (la URL real se define en js/main.js → CONFIG) -->
+        <a class="back" href="../index.html" data-landing>← VÉRTICE</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ 1 · INICIO ============ -->
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Portafolio personal · VÉRTICE · Cuenca, Ecuador</p>
+          <h1>Doménica Guerrero <em>“Camille”</em></h1>
+          <p class="role">Diseñador Multimedia</p>
+          <p class="tagline">El cine de lo cotidiano. <br>Luz, emoción y movimiento.</p>
+          <div class="cta">
+            <a class="btn btn-solid" href="#trabajos">Ver trabajos</a>
+            <a class="btn btn-line" href="#contacto">Contacto</a>
+          </div>
+        </div>
+
+        <!-- Foto con “cartela” de museo, siguiendo la estética de sala de exposición de VÉRTICE -->
+        <figure class="hero-photo reveal">
+          <div class="frame">
+            <img src="assets/img/perfil.jpg" alt="Retrato de Doménica Guerrero, con lentes redondos y cabello cobrizo" width="900" height="900">
+          </div>
+          <figcaption class="placard">
+            <strong>Camille</strong>
+            <span>Autorretrato · 2026</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 2 · SOBRE MÍ ============ -->
+    <section class="about" id="sobre-mi">
+      <div class="wrap about-grid">
+        <blockquote class="quote reveal">
+          <p>“Para trabajar basta estar convencido de una cosa: que trabajar es menos aburrido que divertirse.”</p>
+          <footer>— Charles Baudelaire</footer>
+        </blockquote>
+
+        <div class="about-body reveal">
+          <h2 class="sec-title"><span class="num">01</span> Sobre mí</h2>
+          <p class="lead">Cada proyecto es una oportunidad para transformar emociones en imágenes.</p>
+          <p>Mi trabajo busca crear piezas visuales que comuniquen más allá de la estética, utilizando el diseño como un lenguaje capaz de contar historias, provocar sensaciones y permanecer en la memoria del espectador.</p>
+
+          <h3 class="mini">Áreas de interés</h3>
+          <ol class="areas">
+            <li><span>01</span> Producción audiovisual</li>
+            <li><span>02</span> Fotografía y video</li>
+            <li><span>03</span> Diseño gráfico</li>
+            <li><span>04</span> Ilustración</li>
+          </ol>
+
+          <h3 class="mini">Software</h3>
+          <ul class="chips" aria-label="Software que utilizo">
+            <li>Illustrator</li>
+            <li>Photoshop</li>
+            <li>InDesign</li>
+            <li>Lightroom</li>
+            <li>Blender</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3 · TRABAJOS (galería) ============ -->
+    <section class="works" id="trabajos">
+      <div class="wrap">
+        <div class="works-head reveal">
+          <h2 class="sec-title"><span class="num">02</span> Trabajos seleccionados</h2>
+          <p class="sec-sub">Una sala de exposición con mis piezas de audiovisual, fotografía, diseño gráfico e ilustración. Toca una obra para verla en grande.</p>
+        </div>
+
+        <!-- Filtros (interacción 1). Cada botón lleva data-filter con la categoría -->
+        <div class="filters reveal" role="group" aria-label="Filtrar trabajos por categoría">
+          <button class="chip is-on" data-filter="todos" aria-pressed="true">Todos <small id="countAll"></small></button>
+          <button class="chip" data-filter="audiovisual" aria-pressed="false">Audiovisual</button>
+          <button class="chip" data-filter="fotografia" aria-pressed="false">Fotografía</button>
+          <button class="chip" data-filter="diseno" aria-pressed="false">Diseño gráfico</button>
+          <button class="chip" data-filter="ilustracion" aria-pressed="false">Ilustración</button>
+        </div>
+
+        <!-- Las tarjetas se generan desde js/main.js (arreglo PROYECTOS) -->
+        <div class="gallery" id="gallery" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ 4 · LIENZO (Canvas) ============ -->
+    <section class="canvas-sec" id="lienzo">
+      <div class="wrap canvas-grid">
+        <div class="canvas-copy reveal">
+          <h2 class="sec-title light"><span class="num">03</span> Lienzo · Diafragma</h2>
+          <p>Composición generativa dibujada con <code>&lt;canvas&gt;</code> y JavaScript. Un diafragma de siete láminas, círculos de luz (bokeh) y rayos que respiran: mi forma de resumir <em>luz, emoción y movimiento</em>.</p>
+          <ul class="how">
+            <li><b>Mueve el cursor</b> (o el dedo): arriba abre el diafragma, abajo lo cierra; a los lados lo gira.</li>
+            <li><b>Haz clic</b> para disparar el obturador.</li>
+          </ul>
+          <button class="btn btn-light" id="btnPng" type="button">Descargar composición (PNG)</button>
+        </div>
+        <div class="canvas-box reveal">
+          <canvas id="lienzoCanvas" aria-label="Composición animada de un diafragma de cámara con círculos de luz" role="img"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5 · CONTACTO ============ -->
+    <section class="contact" id="contacto">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <h2 class="sec-title"><span class="num">04</span> Contacto</h2>
+          <p class="lead">¿Tienes un proyecto en mente? Hablemos.</p>
+          <p>Escríbeme sobre producción audiovisual, fotografía, diseño gráfico o ilustración. Respondo lo antes posible.</p>
+          <p class="mailline" id="mailLine" hidden>Correo: <a id="mailLink" href="#"></a></p>
+          <p class="note">Formulario demostrativo: la validación se hace en tu navegador y el mensaje no se envía a ningún servidor.</p>
+        </div>
+
+        <form class="form reveal" id="form" novalidate>
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+            <p class="err" data-for="nombre"></p>
+          </div>
+          <div class="field">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required>
+            <p class="err" data-for="correo"></p>
+          </div>
+          <div class="field">
+            <label for="asunto">Me interesa</label>
+            <select id="asunto" name="asunto">
+              <option>Producción audiovisual</option>
+              <option>Fotografía</option>
+              <option>Diseño gráfico</option>
+              <option>Ilustración</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="mensaje">Mensaje <span class="count" id="msgCount">0 / 400</span></label>
+            <textarea id="mensaje" name="mensaje" rows="5" maxlength="400" required></textarea>
+            <p class="err" data-for="mensaje"></p>
+          </div>
+          <button class="btn btn-solid" type="submit">Enviar mensaje</button>
+          <p class="ok" id="formOk" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="site-footer">
+    <div class="wrap foot-in">
+      <img src="assets/img/logo-hueso.png" alt="Camille" width="585" height="800">
+      <div>
+        <p>© 2026 Doménica Guerrero (Camille). Todos los derechos reservados.</p>
+        <p>Diseño Multimedia · Cuenca, Ecuador</p>
+      </div>
+      <a class="btn btn-light" href="../index.html" data-landing>← Volver a la landing de VÉRTICE</a>
+    </div>
+  </footer>
+
+  <!-- ============ VISOR (modal) — interacción 2 ============
+       <dialog> es un elemento HTML5 nativo: showModal() bloquea el fondo, atrapa el foco y cierra con Esc. -->
+  <dialog class="viewer" id="viewer" aria-labelledby="vTitle">
+    <button class="v-close" id="vClose" aria-label="Cerrar">×</button>
+    <button class="v-nav v-prev" id="vPrev" aria-label="Obra anterior">‹</button>
+    <button class="v-nav v-next" id="vNext" aria-label="Obra siguiente">›</button>
+    <div class="v-stage" id="vStage"></div>
+    <div class="v-info">
+      <p class="v-cat" id="vCat"></p>
+      <h3 id="vTitle"></h3>
+      <p id="vDesc"></p>
+      <p class="v-meta" id="vMeta"></p>
+      <p class="v-count" id="vCount"></p>
+    </div>
+  </dialog>
+
+  <script src="js/lienzo.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

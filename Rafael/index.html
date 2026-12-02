@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ART DESIGN - Colectivo de Diseño Multimedia de Cuenca: animación, videojuegos e ilustración">
+    <title>ART DESIGN · Colectivo de Diseño Multimedia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Orbitron:wght@900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+  <a class="marca" href="../index.html" aria-label="vichi · Inicio">vichi</a>
+  <a href="../index.html">← Nuestros diseñadores</a>
+</header>
+
+<main>
+
+  <!-- PORTADA -->
+  <div class="portada">
+    <div>
+      <h1>Rafael <span>Tenesaca</span></h1>
+      <p class="bio">Animación 2D cuadro por cuadro <span>/</span> diseño de videojuegos</p>
+      <div class="enlaces">
+        <a class="boton" href="#trabajos">Ver mis trabajos</a>
+        <a class="boton borde" href="#contacto">Contactarme</a>
+      </div>
+    </div>
+    <figure class="afiche">
+      <video id="gato" autoplay muted loop playsinline aria-label="Animación de un gato negro que salta">
+        <source src="videos/Cambiazo.mp4" type="video/mp4">
+      </video>
+      <figcaption>Cambiazo · 12 FPS</figcaption>
+    </figure>
+  </div>
+
+  <!-- IDENTIDAD CREATIVA -->
+  <section id="sobre-mi">
+    <h2>Identidad creativa</h2>
+    <div class="perfil">
+      <img src="imagenes/perfil.jpeg" alt="Foto de Rafael Tenesaca frente al espejo, con lentes y camiseta negra">
+      <div>
+        <p>Soy <strong>Rafael Tenesaca</strong>, estudiante de Diseño Multimedia en la Universidad Politécnica Salesiana. Me gusta dar vida a los dibujos: animo <em>cuadro por cuadro</em> y diseño videojuegos donde dibujar es parte de la aventura.</p>
+        <ul>
+          <li>Animación 2D cuadro por cuadro.</li>
+          <li>Videojuegos independientes con arte hecho a mano.</li>
+          <li>Ilustración inspirada en las leyendas y paisajes de Cuenca.</li>
+        </ul>
+        <p>Quiero diseñar contenidos donde el movimiento y el dibujo cuenten historias, aplicando principios de animación como el timing, la anticipación y el squash and stretch.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRABAJOS -->
+  <section id="trabajos">
+    <h2>Mis trabajos creativos</h2>
+    <div class="enlaces">
+      <a class="boton borde" href="#animacion">Animación 2D</a>
+      <a class="boton borde" href="#dibujo">Dibujo creativo</a>
+      <a class="boton borde" href="#photoshop">Photoshop</a>
+      <a class="boton borde" href="#illustrator">Illustrator</a>
+    </div>
+
+    <div class="categoria" id="animacion">
+      <h3>Animación 2D</h3>
+      <div class="rejilla">
+        <article class="proyecto">
+          <video class="obra" controls preload="metadata" poster="imagenes/gato-miniatura.jpg" aria-label="Animación del gato negro en movimiento">
+            <source src="videos/Cambiazo.mp4" type="video/mp4">
+            Tu navegador no admite el reproductor de video.
+          </video>
+          <div class="texto">
+            <small>Animación 2D · 1080x1080</small>
+            <h4>Gato negro en movimiento</h4>
+            <p>Animación corta cuadro por cuadro de un gato negro en estilo silueta con ojos blancos, trabajada con masa, anticipación y follow-through.</p>
+            <p class="herramienta">Adobe Animate, 12 FPS.</p>
+          </div>
+        </article>
+        <article class="proyecto">
+          <video class="obra" controls preload="metadata" poster="imagenes/giro-miniatura.jpg" aria-label="Animación de un gato dibujado en blanco y negro">
+            <source src="videos/Giro.mp4" type="video/mp4">
+            Tu navegador no admite el reproductor de video.
+          </video>
+          <div class="texto">
+            <small>Animación 2D · 1080x1080</small>
+            <h4>Giro</h4>
+            <p>Animación corta cuadro por cuadro de un gato dibujado en blanco y negro con trazo grueso.</p>
+            <p class="herramienta">Animación a 12 FPS.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="categoria" id="dibujo">
+      <h3>Dibujo creativo</h3>
+      <div class="rejilla">
+        <article class="proyecto ancho">
+          <img class="obra entero" src="imagenes/acrilico-mario-bowser.jpg" alt="Pintura en acrílico de Mario y Bowser espalda con espalda: a la izquierda un escenario oscuro con castillo y a la derecha uno brillante con cielo azul y planta piraña">
+          <div class="texto">
+            <small>Dibujo creativo · Pintura</small>
+            <h4>Acrílico sobre lienzo</h4>
+            <p>A partir de una base de composición dual, se diseña a dos personajes de la cultura pop tanto en un escenario oscuro como brillante para tener las dos perspectivas.</p>
+            <p class="herramienta">Acrílico sobre lienzo</p>
+          </div>
+        </article>
+        <article class="proyecto">
+          <img class="obra vertical" src="imagenes/acuarela-vela.jpg" alt="Acuarela de una vela encendida con fondo de pinceladas azules frías">
+          <div class="texto">
+            <small>Dibujo creativo · Acuarela</small>
+            <h4>Ejercicio creativo de acuarela</h4>
+            <p>A partir de una base de técnica de acuarela, se diseña una vela encendida tanto en un fondo cálido como frío para tener las dos temperaturas.</p>
+            <p class="herramienta">Acuarela</p>
+          </div>
+        </article>
+        <article class="proyecto">
+          <img class="obra vertical" src="imagenes/acuarela-gato.jpg" alt="Gato naranja con los ojos cerrados pintado en acuarela con líneas de tinta negra">
+          <div class="texto">
+            <small>Dibujo creativo · Acuarela y tinta</small>
+            <h4>Gato en acuarela</h4>
+            <p>Retrato de un gato naranja de pelaje largo con los ojos cerrados, trabajado con manchas de acuarela y líneas finas de tinta en bigotes y contornos.</p>
+            <p class="herramienta">Acuarela y tinta</p>
+          </div>
+        </article>
+        <article class="proyecto">
+          <img class="obra vertical" src="imagenes/paisaje-guiado.jpg" alt="Paisaje de un bosque pintado con troncos oscuros en primer plano y fondo verde luminoso">
+          <div class="texto">
+            <small>Dibujo creativo · Pintura</small>
+            <h4>Paisaje guiado</h4>
+            <p>A partir de una base de perspectiva atmosférica, se diseña un paisaje de un bosque tanto con planos de luz como de sombra para tener las dos profundidades.</p>
+            <p class="herramienta">Pintura con perspectiva atmosférica</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="categoria" id="photoshop">
+      <h3>Diseños en Photoshop</h3>
+      <div class="rejilla">
+        <article class="proyecto">
+          <img class="obra vertical" src="imagenes/intervencion-fotografica.jpg" alt="Fotografía de dos músicos sobre un fondo gris con un logotipo grande y frases de canciones alrededor en letra cursiva">
+          <div class="texto">
+            <small>Diseño gráfico · Intervención fotográfica</small>
+            <h4>Intervención fotográfica</h4>
+            <p>A partir de una base de fotografía y composición gráfica, se diseña un homenaje tanto de retrato directo como de montaje de texto para tener las dos narrativas.</p>
+            <p class="herramienta">Diseño realizado en Photoshop</p>
+          </div>
+        </article>
+        <article class="proyecto">
+          <img class="obra vertical" src="imagenes/afiche-rockmaster.jpg" alt="Afiche del Festival Rockmaster Cuenca con un bajista en escenario, letras rojas y logotipos de invitados y auspiciante">
+          <div class="texto">
+            <small>Diseño gráfico · Afiche</small>
+            <h4>Festival Rockmaster Cuenca</h4>
+            <p>Afiche para un festival de rock en el Coliseo Mayor de Cuenca, con fotografía de escenario, tipografía de estilo metalero y bloque inferior con invitados y auspiciantes.</p>
+            <p class="herramienta">Diseño realizado en Photoshop</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="categoria" id="illustrator">
+      <h3>Diseños en Illustrator</h3>
+      <div class="rejilla">
+        <article class="proyecto">
+          <img class="obra vertical" src="imagenes/afiche-cortos-animados.jpg" alt="Afiche del concurso de cortos animados 2D-3D con una cámara y cintas de película en formas geométricas moradas">
+          <div class="texto">
+            <small>Diseño gráfico · Afiche</small>
+            <h4>Concurso de cortos animados 2D-3D</h4>
+            <p>A partir de una base de composición vectorial, se diseña un afiche informativo tanto con elementos tipográficos como con ilustración geométrica para tener las dos funciones comunicativas.</p>
+            <p class="herramienta">Afiche diseñado en Illustrator</p>
+          </div>
+        </article>
+        <article class="proyecto">
+          <img class="obra entero" src="imagenes/proyecto1.png" alt="Tríptico morado y lila, cara exterior, con las palabras UX, UI, design y usability en tipografía grande">
+          <img class="obra entero" src="imagenes/triptico-interior.png" alt="Tríptico morado y lila, cara interior, con definiciones de UI y UX y listas de conceptos fundamentales">
+          <div class="texto">
+            <small>Diseño gráfico · Tríptico</small>
+            <h4>UX & UI Design</h4>
+            <p>Diseño de tríptico explicativo de experiencia de usuario y diseño de interfaz, en composición editorial y estilo Y2K. Se muestran la cara exterior y la cara interior de la pieza.</p>
+            <p class="herramienta">Tríptico diseñado en Illustrator</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- EXPERIENCIA MULTIMEDIA -->
+  <section id="multimedia">
+    <h2>Experiencia multimedia</h2>
+    <div class="multimedia">
+      <div>
+        <h3>Audio ambiental</h3>
+        <audio controls>
+          <source src="audio/ambiente.mp3" type="audio/mpeg">
+          Tu navegador no admite el reproductor de audio.
+        </audio>
+        <p>El audio ambiental es el tipo de música suave que imagino de fondo en mis animaciones y en los paisajes de mis videojuegos. El video presenta mis dos trabajos en secuencia, mostrando cómo el dibujo se convierte en movimiento.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LABORATORIO: GATO EN CANVAS -->
+  <section id="laboratorio" class="laboratorio">
+    <h2>Gato en canvas</h2>
+    <canvas id="gatoCanvas" width="450" height="450" role="img" aria-label="Gato negro de silueta con ojos blancos y un collar lila, animado sobre un fondo violeta con destellos"></canvas>
+    <div class="controles">
+      <button type="button" id="btnSaltar">Saltar</button>
+      <button type="button" id="btnPausa" class="sec" aria-pressed="false">Pausar</button>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p class="nota"><strong>Formulario demostrativo:</strong> no guarda datos ni envía mensajes reales. Pruébalo solo con datos ficticios.</p>
+    <form action="#" method="get">
+      <label for="nombre">Nombre del visitante</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="correo">Correo electrónico</label>
+      <input type="email" id="correo" name="correo" required>
+
+      <label for="proyecto">Tipo de proyecto de interés</label>
+      <select id="proyecto" name="proyecto" required>
+        <option value="">Selecciona una opción</option>
+        <option value="animacion">Animación 2D</option>
+        <option value="videojuego">Videojuego</option>
+        <option value="ilustracion">Ilustración</option>
+      </select>
+
+      <fieldset>
+        <legend>Modalidad de colaboración</legend>
+        <label class="opcion"><input type="radio" name="modalidad" value="presencial" required> Presencial</label>
+        <label class="opcion"><input type="radio" name="modalidad" value="virtual"> Virtual</label>
+      </fieldset>
+
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+      <button type="submit">Enviar (demostración)</button>
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <a class="marca" href="../index.html" aria-label="vichi · Inicio">vichi</a>
+  <span>Rafael Tenesaca · Diseño Multimedia · Universidad Politécnica Salesiana (2026)</span>
+  <a href="../index.html#disenadores" style="margin-left:auto">← Volver a diseñadores</a>
+</footer>
+
+<script>
+  var reducido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Respeta a quien prefiere menos movimiento: el gato de la portada no se reproduce solo
+  if (reducido) {
+    var g = document.getElementById("gato");
+    g.removeAttribute("autoplay"); g.pause(); g.setAttribute("controls", "");
+  }
+
+  // ===== GATO EN CANVAS =====
+  (function () {
+    var canvas = document.getElementById("gatoCanvas");
+    var ctx = canvas.getContext("2d");
+    var W = canvas.width, H = canvas.height;
+    var SUELO = 392, NEGRO = "#101012", ROSA = "#f3d9ff", CIAN = "#ffffff";
+
+    var pausado = reducido;          // con movimiento reducido arranca quieto
+    var tiempo = 0, ultimo = null;
+    var saltoInicio = null, DURACION = 1000;
+    var mira = { x: 0, y: 0 };       // hacia dónde miran las pupilas (-1 a 1)
+
+    var estrellas = [[60, 70, 14, 0], [380, 60, 18, 1.3], [90, 250, 10, 2.1], [395, 230, 12, 0.7], [330, 130, 8, 2.8], [150, 40, 9, 1.9]];
+
+    function destello(x, y, r, color) {
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.moveTo(x, y - r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.quadraticCurveTo(x, y, x, y + r);
+      ctx.quadraticCurveTo(x, y, x - r, y);
+      ctx.quadraticCurveTo(x, y, x, y - r);
+      ctx.fill();
+    }
+
+    function fondo() {
+      var f = ctx.createLinearGradient(0, 0, 0, H);
+      f.addColorStop(0, "#d9b8ff"); f.addColorStop(0.6, "#b57cf5"); f.addColorStop(1, "#8f55d6");
+      ctx.fillStyle = f; ctx.fillRect(0, 0, W, H);
+      // suelo brillante
+      var s = ctx.createLinearGradient(0, SUELO - 6, 0, H);
+      s.addColorStop(0, "#ffffff55"); s.addColorStop(1, "#ffffff11");
+      ctx.fillStyle = s; ctx.fillRect(0, SUELO - 6, W, H - SUELO + 6);
+      ctx.strokeStyle = "#ffffff88"; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(0, SUELO - 6); ctx.lineTo(W, SUELO - 6); ctx.stroke();
+      // destellos que titilan
+      estrellas.forEach(function (e, i) {
+        var pulso = 0.65 + 0.35 * Math.sin(tiempo * 2.4 + e[3]);
+        destello(e[0], e[1], e[2] * pulso, i % 2 ? "#ffffff" : "#ffffffcc");
+      });
+      destello(70, 330, 6, "#ffffffcc"); destello(375, 320, 7, "#ffffffcc");
+    }
+
+    function dibujarGato(salto) {
+      // salto: { alto, sx, sy }
+      ctx.save();
+      ctx.translate(225, SUELO - salto.alto);
+      ctx.scale(salto.sx, salto.sy);
+      ctx.translate(-225, -SUELO);
+
+      // cola
+      var vaiven = Math.sin(tiempo * 2.2);
+      ctx.strokeStyle = NEGRO; ctx.lineWidth = 22; ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(290, 375);
+      ctx.bezierCurveTo(365, 380, 380 + vaiven * 8, 320, 350 + vaiven * 22, 255 + vaiven * 6);
+      ctx.stroke();
+
+      // cuerpo y patas
+      ctx.fillStyle = NEGRO;
+      ctx.beginPath(); ctx.ellipse(225, 330, 72, 64, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(188, 386, 27, 12, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(262, 386, 27, 12, 0, 0, Math.PI * 2); ctx.fill();
+
+      // orejas (la izquierda se mueve de vez en cuando)
+      var giro = (tiempo % 5 < 0.35) ? Math.sin(tiempo * 40) * 0.08 : 0;
+      ctx.lineJoin = "round"; ctx.lineWidth = 10; ctx.strokeStyle = NEGRO;
+      ctx.save(); ctx.translate(195, 170); ctx.rotate(giro); ctx.translate(-195, -170);
+      ctx.beginPath(); ctx.moveTo(172, 188); ctx.lineTo(166, 116); ctx.lineTo(218, 158); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.restore();
+      ctx.beginPath(); ctx.moveTo(278, 188); ctx.lineTo(284, 116); ctx.lineTo(232, 158); ctx.closePath(); ctx.fill(); ctx.stroke();
+      // interior rosa de las orejas
+      ctx.fillStyle = ROSA;
+      ctx.beginPath(); ctx.moveTo(178, 170); ctx.lineTo(175, 138); ctx.lineTo(202, 160); ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(272, 170); ctx.lineTo(275, 138); ctx.lineTo(248, 160); ctx.closePath(); ctx.fill();
+
+      // cabeza
+      ctx.fillStyle = NEGRO;
+      ctx.beginPath(); ctx.arc(225, 215, 62, 0, Math.PI * 2); ctx.fill();
+
+      // collar rosa con dije
+      ctx.strokeStyle = ROSA; ctx.lineWidth = 9; ctx.lineCap = "round";
+      ctx.beginPath(); ctx.moveTo(184, 266); ctx.quadraticCurveTo(225, 296, 266, 266); ctx.stroke();
+      destello(225, 292, 12, CIAN);
+
+      // ojos con parpadeo
+      var cierre = (tiempo % 3.6 > 3.46) ? 0.1 : 1;
+      [203, 247].forEach(function (ex) {
+        ctx.fillStyle = "#fff";
+        ctx.beginPath(); ctx.ellipse(ex, 215, 14, 16 * cierre, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = NEGRO;
+        ctx.beginPath(); ctx.ellipse(ex + mira.x * 6, 215 + mira.y * 5, 4.5, 12 * cierre, 0, 0, Math.PI * 2); ctx.fill();
+      });
+
+      // nariz, boca y bigotes
+      ctx.fillStyle = ROSA;
+      ctx.beginPath(); ctx.moveTo(219, 237); ctx.lineTo(231, 237); ctx.lineTo(225, 245); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = "#fff"; ctx.lineWidth = 2; ctx.lineCap = "round";
+      ctx.beginPath(); ctx.moveTo(225, 245); ctx.quadraticCurveTo(216, 256, 208, 249);
+      ctx.moveTo(225, 245); ctx.quadraticCurveTo(234, 256, 242, 249); ctx.stroke();
+      ctx.strokeStyle = NEGRO; ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(176, 238); ctx.lineTo(118, 226);
+      ctx.moveTo(176, 246); ctx.lineTo(116, 248);
+      ctx.moveTo(274, 238); ctx.lineTo(332, 226);
+      ctx.moveTo(274, 246); ctx.lineTo(334, 248);
+      ctx.stroke();
+
+      ctx.restore();
+    }
+
+    // salto con anticipación, estiramiento en el aire y aplastamiento al caer
+    function estadoSalto(ahora) {
+      var base = { alto: 0, sx: 1, sy: 1 };
+      if (saltoInicio === null) {
+        var r = Math.sin(tiempo * 2) * 0.012; // respiración suave
+        return { alto: 0, sx: 1 - r, sy: 1 + r };
+      }
+      var p = (ahora - saltoInicio) / DURACION;
+      if (p >= 1) { saltoInicio = null; return base; }
+      if (p < 0.2) { var a = p / 0.2; return { alto: 0, sx: 1 + 0.18 * a, sy: 1 - 0.22 * a }; }
+      if (p < 0.85) {
+        var q = (p - 0.2) / 0.65, h = Math.sin(Math.PI * q) * 130, est = Math.sin(Math.PI * q);
+        return { alto: h, sx: 1 - 0.1 * est, sy: 1 + 0.14 * est };
+      }
+      var l = (p - 0.85) / 0.15;
+      return { alto: 0, sx: 1 + 0.2 * (1 - l), sy: 1 - 0.24 * (1 - l) };
+    }
+
+    function dibujar(ahora) {
+      fondo();
+      var est = estadoSalto(ahora);
+      // sombra que se encoge al subir
+      var k = 1 - est.alto / 260;
+      ctx.fillStyle = "#1a0a3366";
+      ctx.beginPath(); ctx.ellipse(225, SUELO + 6, 95 * k, 12 * k, 0, 0, Math.PI * 2); ctx.fill();
+      dibujarGato(est);
+    }
+
+    function ciclo(ahora) {
+      if (ultimo === null) ultimo = ahora;
+      if (!pausado) tiempo += (ahora - ultimo) / 1000;
+      ultimo = ahora;
+      dibujar(ahora);
+      requestAnimationFrame(ciclo);
+    }
+    requestAnimationFrame(ciclo);
+
+    canvas.addEventListener("pointermove", function (e) {
+      var r = canvas.getBoundingClientRect();
+      mira.x = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width - 0.5) * 2));
+      mira.y = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height - 0.5) * 2));
+    });
+    canvas.addEventListener("pointerleave", function () { mira.x = 0; mira.y = 0; });
+
+    document.getElementById("btnSaltar").addEventListener("click", function () {
+      if (saltoInicio === null) saltoInicio = performance.now();
+    });
+    var btnPausa = document.getElementById("btnPausa");
+    function etiquetaPausa() {
+      btnPausa.textContent = pausado ? "Reanudar" : "Pausar";
+      btnPausa.setAttribute("aria-pressed", pausado ? "true" : "false");
+    }
+    btnPausa.addEventListener("click", function () { pausado = !pausado; etiquetaPausa(); });
+    etiquetaPausa();
+  })();
+</script>
+</body>
+</html>
